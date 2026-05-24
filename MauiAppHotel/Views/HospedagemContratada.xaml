@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.Views.HospedagemContratada"
+    BackgroundColor="#0F172A"
+    Title="Confirmado">
+
+    <VerticalStackLayout
+        Padding="30"
+        Spacing="30"
+        VerticalOptions="Center">
+
+        <Label
+            Text="✅ Reserva Confirmada!"
+            FontSize="34"
+            FontAttributes="Bold"
+            HorizontalOptions="Center"
+            TextColor="White"/>
+
+        <Frame
+            BackgroundColor="#1E293B"
+            CornerRadius="20"
+            Padding="20"
+            HasShadow="True">
+
+            <VerticalStackLayout Spacing="15">
+
+                <Label
+                    Text="Sua hospedagem foi realizada com sucesso."
+                    FontSize="20"
+                    HorizontalOptions="Center"
+                    TextColor="White"/>
+
+                <Label
+                    Text="Obrigado por escolher nosso hotel!"
+                    FontSize="18"
+                    HorizontalOptions="Center"
+                    TextColor="#CBD5E1"/>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+    </VerticalStackLayout>
+
+</ContentPage>

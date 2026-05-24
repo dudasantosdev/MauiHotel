@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.Views.ContratacaoHospedagem"
+    BackgroundColor="#0F172A"
+    Title="App Hotel">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="22">
+
+            <Image
+                Source="hotel.png"
+                HeightRequest="220"
+                Aspect="AspectFill"/>
+
+            <Label
+                Text="🏨 App Hotel Premium"
+                FontSize="34"
+                FontAttributes="Bold"
+                TextColor="White"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Faça sua reserva com conforto e praticidade"
+                FontSize="16"
+                TextColor="#CBD5E1"
+                HorizontalOptions="Center"/>
+
+            <Border
+                StrokeThickness="0"
+                BackgroundColor="#1E293B"
+                StrokeShape="RoundRectangle 25"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Label
+                        Text="👨 Adultos"
+                        TextColor="White"
+                        FontSize="18"/>
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <Stepper
+                            x:Name="stp_adultos"
+                            Minimum="0"
+                            Maximum="10"/>
+
+                        <Label
+                            x:Name="lbl_adultos"
+                            Grid.Column="1"
+                            Text="0"
+                            FontSize="22"
+                            FontAttributes="Bold"
+                            TextColor="#38BDF8"/>
+
+                    </Grid>
+
+                    <Label
+                        Text="🧒 Crianças"
+                        TextColor="White"
+                        FontSize="18"/>
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <Stepper
+                            x:Name="stp_criancas"
+                            Minimum="0"
+                            Maximum="10"/>
+
+                        <Label
+                            x:Name="lbl_criancas"
+                            Grid.Column="1"
+                            Text="0"
+                            FontSize="22"
+                            FontAttributes="Bold"
+                            TextColor="#38BDF8"/>
+
+                    </Grid>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Border
+                StrokeThickness="0"
+                BackgroundColor="#1E293B"
+                StrokeShape="RoundRectangle 25"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label
+                        Text="🛏 Escolha sua suíte"
+                        FontSize="20"
+                        FontAttributes="Bold"
+                        TextColor="White"/>
+
+                    <Picker
+                        x:Name="pck_quarto"
+                        Title="Selecione sua acomodação"
+                        BackgroundColor="#334155"
+                        TextColor="White"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Border
+                StrokeThickness="0"
+                BackgroundColor="#1E293B"
+                StrokeShape="RoundRectangle 25"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Label
+                        Text="📅 Período da hospedagem"
+                        FontSize="20"
+                        FontAttributes="Bold"
+                        TextColor="White"/>
+
+                    <Label
+                        Text="Check-in"
+                        TextColor="#CBD5E1"/>
+
+                    <DatePicker
+                        x:Name="dtpck_checkin"
+                        DateSelected="dtpck_checkin_DateSelected"
+                        BackgroundColor="#334155"
+                        TextColor="White"/>
+
+                    <Label
+                        Text="Check-out"
+                        TextColor="#CBD5E1"/>
+
+                    <DatePicker
+                        x:Name="dtpck_checkout"
+                        BackgroundColor="#334155"
+                        TextColor="White"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Button
+                Text="✨ Confirmar Reserva"
+                Clicked="Button_Clicked"
+                BackgroundColor="#8B5CF6"
+                TextColor="White"
+                FontAttributes="Bold"
+                FontSize="20"
+                HeightRequest="60"
+                CornerRadius="20"/>
+
+            <Button
+                Text="ℹ️ Sobre o Projeto"
+                Clicked="BtnSobre_Clicked"
+                BackgroundColor="#F43F5E"
+                TextColor="White"
+                FontAttributes="Bold"
+                HeightRequest="55"
+                CornerRadius="20"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
